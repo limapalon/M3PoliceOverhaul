@@ -1,0 +1,106 @@
+{
+ "dlc/598020/content300/sds/script/dlc01/quest_dlc01_sheriff_ambient_s.sds": {
+  "GOG": "1bd9db669c22e0610211ad051c02e6a5cebf5a7b",
+  "Steam 2026-10": "3988c11292d5c05a5299882f4a0fd88a118b0051"
+ },
+ "sds_retail/basic_anim/anim_project.sds": {
+  "GOG": "81a7f3f22a119065c78ea901a5f21c75f67737f3",
+  "Steam 2026-10": "81a7f3f22a119065c78ea901a5f21c75f67737f3"
+ },
+ "sds_retail/basic_anim/script_prop_grips.sds": {
+  "GOG": "3b1dbf8d52a7431c35db303f8e9cfa9a0400823f",
+  "Steam 2026-10": "3b1dbf8d52a7431c35db303f8e9cfa9a0400823f"
+ },
+ "sds_retail/combinables/behavior_profiles.sds": {
+  "GOG": "28a685a46a048e23a9e5b92c8c30534b9b706e2a",
+  "Steam 2026-10": "28a685a46a048e23a9e5b92c8c30534b9b706e2a"
+ },
+ "sds_retail/combinables/spawnprofiles.sds": {
+  "GOG": "5699953ac2af96ad8b911bc569eea20d850d27ba",
+  "Steam 2026-10": "4ef09076fb307ca3013752c737248413e37e4d25"
+ },
+ "sds_retail/cutscenes/fmv/act_2/fmv_0320_a2_get_grecco.sds": {
+  "GOG": "aea61517441800078c9f9cb09c8b656b5c57afe8",
+  "Steam 2026-10": "aea61517441800078c9f9cb09c8b656b5c57afe8"
+ },
+ "sds_retail/cutscenes/fmv/act_2/fmv_0340_a2_greccos_demise.sds": {
+  "GOG": "26d103601caaf81ffdca1ffe3ffa310c57629fda",
+  "Steam 2026-10": "193877a60cb1f17b8f44c9fa48c862a62305ea75"
+ },
+ "sds_retail/gui/ingame_gui.sds": {
+  "GOG": "f0c7ef2b9bd6f860351faf52c1aa3e4ce05484db",
+  "Steam 2026-10": "585782bc3ee4fdfe67b7366bb03cf3d2e4ae036a"
+ },
+ "sds_retail/script/quest_get_grecco_p.sds": {
+  "GOG": "f5a2139ad5e0c7d2ed7f50d15a612782f9da8326",
+  "Steam 2026-10": "f5a2139ad5e0c7d2ed7f50d15a612782f9da8326"
+ },
+ "sds_retail/string_tables/stringtable_cz.sds": {
+  "GOG": "27549f4c6188219ac21d8c2dae2c8e825cc5d8f9",
+  "Steam 2026-10": "6b48b647dda20376c37d595fc9dafb4ac3c09aca"
+ },
+ "sds_retail/string_tables/stringtable_de.sds": {
+  "GOG": "3f22d42e2cf963801e48a9799435d1b1f1eee919",
+  "Steam 2026-10": "ce4646d080a78f3a2f9013dd0446b0fa3aa74a6c"
+ },
+ "sds_retail/string_tables/stringtable_en.sds": {
+  "GOG": "821963eb352cacd54ef7403ad45e0839007cc0c5",
+  "Steam 2026-10": "ad4b93fc500bc689ef16e735d5fb4a21bb7a75a5"
+ },
+ "sds_retail/string_tables/stringtable_es-la.sds": {
+  "GOG": "97b9a67cca528f9fada1971edef9cbb533fe3563",
+  "Steam 2026-10": "32eb366e514fd0f50f23f9972bf2a815215a46cb"
+ },
+ "sds_retail/string_tables/stringtable_es.sds": {
+  "GOG": "fac03b78af5238ca857c3f3e0a117d982437f645",
+  "Steam 2026-10": "05d1442d723ead399d9f0484e64f0862a143c9be"
+ },
+ "sds_retail/string_tables/stringtable_fr.sds": {
+  "GOG": "47868b73a8a0c95a7847b8a27732ad7dc1d62303",
+  "Steam 2026-10": "8988c6ca0ccf849ace14d44063e7139820d3de4a"
+ },
+ "sds_retail/string_tables/stringtable_it.sds": {
+  "GOG": "7103e19b48e2067f716bbd6948bd47740f26eb24",
+  "Steam 2026-10": "62a60d445bfa774efe083f6d946d0852520215f5"
+ },
+ "sds_retail/string_tables/stringtable_ja.sds": {
+  "GOG": "4cef98c02a56b285147652dfef233ff52aae8c42",
+  "Steam 2026-10": "dd99aaf7753ad95c6255897f7b61f9ef2f6ac26d"
+ },
+ "sds_retail/string_tables/stringtable_ko.sds": {
+  "GOG": "9f640056623b81cd41cae9898618955db0d65d23",
+  "Steam 2026-10": "c363521c7574dafc903e449cfca3c08107c60f3c"
+ },
+ "sds_retail/string_tables/stringtable_pl.sds": {
+  "GOG": "9b1bb06ac2451136441c5f4aa8124aee48f1465d",
+  "Steam 2026-10": "29f036981faeb8510bed6f48a5bca74a67ae4b20"
+ },
+ "sds_retail/string_tables/stringtable_pt.sds": {
+  "GOG": "58dc4d483b1b67a717ba545693167a6c31183968",
+  "Steam 2026-10": "13349e219ce9f8c5b7254bda42c2f4f9361d3a68"
+ },
+ "sds_retail/string_tables/stringtable_ru.sds": {
+  "GOG": "81be21b1a5835effbe16f7ff8de5fe5b10fa9eb0",
+  "Steam 2026-10": "6011765d565ae6c97505a66e350ea85efd26358f"
+ },
+ "sds_retail/string_tables/stringtable_zh-s.sds": {
+  "GOG": "c001c044b1b9e1ee1a605c945a8b312e3360c829",
+  "Steam 2026-10": "891291407c525ae91d9f4a9297db73ea114f4d99"
+ },
+ "sds_retail/string_tables/stringtable_zh-t.sds": {
+  "GOG": "6fd052e3a9064035f67971cfbf9ac64a71dfdc08",
+  "Steam 2026-10": "6fa3fe275f44641506dbd8abcb176e71a26f616f"
+ },
+ "sds_retail/tables/ingame.sds": {
+  "GOG": "785a5b060e7864f6463dbaa8df55d2dfa42bccd1",
+  "Steam 2026-10": "03ee9cdec87ec6e62e174e3b5ee4ed2e13ca7725"
+ },
+ "sds_retail/tables/tables.sds": {
+  "GOG": "bd4990efa9b1bd4b89a0d86eb674e77d24492a7b",
+  "Steam 2026-10": "d204057f66293b3a4c72dbc470b05179fa280017"
+ },
+ "sds_retail/tables/temp_tables.sds": {
+  "GOG": "225092ad8afb82c0512cce79d20e5214e18af30b",
+  "Steam 2026-10": "225092ad8afb82c0512cce79d20e5214e18af30b"
+ }
+}

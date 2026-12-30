@@ -1,0 +1,17 @@
+# only the sources: nothing built and nothing of the games belongs in here
+__pycache__/
+clean/
+m1de-anim/
+dist/
+work/
+wine-prefix/
+*.sds
+*.hk
+*.asi
+*.o
+*.exe
+*.pickle
+*.log
+*.log.previous
+mods/police/build/
+mods/police-anim/known.txt

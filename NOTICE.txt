@@ -1,0 +1,20 @@
+Police Overhaul for Mafia III: Definitive Edition
+Copyright (C) 2026 limapalon
+https://github.com/limapalon/M3PoliceOverhaul
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the
+Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE. See LICENSE.txt for the full text. The complete source code is at the address above.
+
+ADDITIONAL PERMISSION under GNU GPL version 3 section 7
+You may load this program into Mafia III: Definitive Edition as a separate plugin file, together with the script file that belongs to it, that
+game's own libraries and other plugins, and pass this program on for that use, even though the game is not under the GPL. This permission covers
+only loading them as separate files. It does not allow building this program's code, in source or compiled form, changed or unchanged, into the
+game or any other program that is not under the GPL.
+
+WHAT THE GPL HERE DOES NOT COVER
+- Files of the games stay the property of their owners (Take-Two Interactive / 2K and their licensors). They are not under the GPL and this
+  notice gives nobody any rights to them. Here that is every .sds file in the download: archives of Mafia III: Definitive Edition with our
+  changes, and animations from Mafia: Definitive Edition. The same goes for names and lines of dialogue of the games quoted in the source.
+- dinput8.dll in the download is Ultimate ASI Loader by ThirteenAG, under the MIT License: see Ultimate-ASI-Loader-LICENSE.txt.
